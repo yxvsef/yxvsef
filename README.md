@@ -1,6 +1,20 @@
 ## Hi there 👋
 
-I'm Yous (**yxvsef**). I build small free tools and contribute to open source.
+I'm Yous (**yxvsef**), a native Spanish/English/Arabic translator and open-source contributor focused on documentation, localization and small web tools.
+
+![Spanish](https://img.shields.io/badge/Spanish-native-c60b1e) ![English](https://img.shields.io/badge/English-native-1f6feb) ![Arabic](https://img.shields.io/badge/Arabic-native-006c35)
+
+## What I do
+
+- EN↔ES and EN↔AR translation and localization of documentation and wikis
+- README and docs writing
+- Small JavaScript/TypeScript/Python tools and simple web UIs
+- Design in Canva: carousels and infographics
+
+## Current work
+
+- Spanish translation contributions to the [ZecHub wiki](https://github.com/ZecHub/zechub/pulls?q=is%3Apr+author%3Ayxvsef) (10 pull requests)
+- A bilingual ES/EN blog at [yxvssef.com](https://yxvssef.com)
 
 ## Support my work
 
