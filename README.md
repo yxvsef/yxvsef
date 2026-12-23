@@ -15,12 +15,13 @@ I'm Yous (**yxvsef**), a native Spanish/English/Arabic translator and open-sourc
 
 - Spanish translation contributions to the [ZecHub wiki](https://github.com/ZecHub/zechub/pulls?q=is%3Apr+author%3Ayxvsef) (10 pull requests)
 - A bilingual ES/EN blog at [yxvssef.com](https://yxvssef.com)
+- [ForgeKitly](https://forgekitly.com) — free online tools in Spanish (QR codes, text, images and more)
 
 ## Support my work
 
 If my projects or contributions helped you, you can support me with a crypto donation. Thank you!
 
-- **BTC (Bitcoin):** `bc1q37hxfz8f0933ylr9w96wrcl8hc9tfskcwwxkjd`
+- **BTC (Bitcoin):** `bc1q37hxfz8f0933ylr9w96wrc18hc9tfskcwwxkjd`
 - **USDC (Solana):** `6rt4CGLhR2crLoye3sMP4MPmCjLev3wHHPXTYLVSoytr`
 - **USDT (Solana):** `6rt4CGLhR2crLoye3sMP4MPmCjLev3wHHPXTYLVSoytr`
 
